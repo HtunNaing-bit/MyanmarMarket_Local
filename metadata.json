@@ -1,0 +1,9 @@
+{
+  "name": "MyanMarket Local",
+  "description": "A hyper-local 'TikTok meets Grab' super app connecting neighborhoods via short videos and instant commerce.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
